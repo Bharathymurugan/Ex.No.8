@@ -3,8 +3,9 @@
 An experimental study of prompt engineering techniques for recreating visual references using AI-powered text-to-image generation models.
 
 ---
-Reg no: 212225040046
-Date: 30.11.2026
+## Reg no: 212225040046
+
+## Date: 30.11.2026
 
 ## 1. Aim
 
