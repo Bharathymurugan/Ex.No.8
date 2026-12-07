@@ -1,8 +1,10 @@
-# AI-Based Image Recreation Using Text-to-Image Generation
+# Exp 8: AI-Based Image Recreation Using Text-to-Image Generation
 
 An experimental study of prompt engineering techniques for recreating visual references using AI-powered text-to-image generation models.
 
 ---
+Reg no: 212225040046
+Date: 30.11.2026
 
 ## 1. Aim
 
@@ -120,7 +122,7 @@ Strict requirements: Preserve the open valley structure, the dominant mountain o
 
 
 
-## 5.7 Comparison Report
+## 5.6 Comparison Report
 
 **Similarities to evaluate:**
 
@@ -209,14 +211,10 @@ Camera perspective: eye-level street photography, wide-angle lens, realistic dep
 Visual style: photorealistic architectural photography, vintage analog film aesthetic, cinematic natural lighting, high-detail environmental textures, 16:9 aspect ratio.
 
 Avoid modern vehicles, contemporary glass buildings, artificial colors, exaggerated architectural structures, cartoon-like rendering and excessive digital sharpening.
+<img width="896" height="1200" alt="Gemini_Generated_Image_54lq6q54lq6q54lq" src="https://github.com/user-attachments/assets/54f411b5-6a0c-4f7e-9cdc-4a833a3407c4" />
 
-## 6.6 Generated Image
 
-<!-- INSERT GENERATED IMAGE 2 HERE -->
-
-![Generated Vintage Street](images/generated_2.png)
-
-## 6.7 Comparison Report
+## 6.6 Comparison Report
 
 **Similarities to evaluate:**
 
